@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+# Regenerate the snapshot menu block in the installed Limine config. The
+# installer writes the markers; Snapper owns the read-only snapshots.
+set -euo pipefail
+
+conf="${RYOKU_LIMINE_CONF:-/boot/EFI/BOOT/limine.conf}"
+[[ -f $conf ]] || exit 0
+root_uuid="$(findmnt -no UUID /)"
+[[ -n $root_uuid ]] || exit 1
+kernel="$(find /boot -maxdepth 1 -type f -name 'vmlinuz*' | sort -V | tail -1 || true)"
+initramfs="$(find /boot -maxdepth 1 -type f -name 'initramfs*.img' | sort -V | tail -1 || true)"
+[[ -n $kernel && -n $initramfs ]] || exit 0
+snapshots="/.snapshots"
+[[ -d $snapshots ]] || exit 0
+
+block="$(mktemp)"
+trap 'rm -f "$block"' EXIT
+{
+	for snapshot in $(find "$snapshots" -mindepth 2 -maxdepth 2 -type d -name snapshot | sort -V); do
+		id="$(basename "$(dirname "$snapshot")")"
+		printf '/Snapshot %s\n' "$id"
+		printf '    protocol: linux\n'
+		printf '    kernel_path: boot():/%s\n' "$(basename "$kernel")"
+		printf '    module_path: boot():/%s\n' "$(basename "$initramfs")"
+		printf '    cmdline: root=UUID=%s rootflags=subvol=@/.snapshots/%s/snapshot ro quiet splash\n\n' \
+			"$root_uuid" "$id"
+	done
+} >"$block"
+
+awk -v block="$block" '
+	/^# BEGIN RYOKU SNAPSHOTS$/ {
+		print
+		while ((getline line < block) > 0) print line
+		close(block)
+		skip = 1
+		next
+	}
+	skip && /^# END RYOKU SNAPSHOTS$/ {
+		skip = 0
+		print
+		next
+	}
+	skip { next }
+	{ print }
+' "$conf" >"$conf.new"
+mv "$conf.new" "$conf"

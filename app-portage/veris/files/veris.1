@@ -1,0 +1,169 @@
+.TH VERIS 1
+.SH NAME
+veris \- preview and apply Portage operations with explicit approval
+.SH SYNOPSIS
+.B veris
+[\fIcommand\fR] [\fIoptions\fR]
+.SH DESCRIPTION
+Veris previews Portage operations, hashes the prepared plan, and applies it
+only after terminal confirmation or an exact \-\-approve\-plan digest.
+.SH COMMANDS
+.TP
+.B search
+search package atoms
+.TP
+.B show
+show package metadata and USE flags
+.TP
+.B flags
+show or edit USE flags
+Options: --global --enable --disable --reset --reset-all --apply --json
+.TP
+.B unmask
+accept a keyword or unmask a package
+Options: --keyword --unmask --apply
+.TP
+.B install
+preview or install packages
+Options: --resolve --engine --version --slot --oneshot --buildpkg --jobs --apply --approve-plan
+.TP
+.B resolve
+preview a conflict resolution through Portage
+Options: --apply --snapshot --approve-plan
+.TP
+.B remove
+remove packages
+Options: --apply --approve-plan
+.TP
+.B update
+update packages or @world
+Options: --apply --approve-plan
+.TP
+.B status
+print environment status
+Options: --json
+.TP
+.B solve
+run the advisory solver with Portage fallback
+Options: --full-tree --greedy --max-depth --max-nodes --max-time --json
+.TP
+.B plan
+save, show or apply a typed plan
+Options: save show apply --snapshot --approve-plan
+.TP
+.B deps
+read dependencies
+Options: --tree --json
+.TP
+.B revdeps
+read reverse dependencies
+Options: --json
+.TP
+.B files
+list package files
+Options: --json
+.TP
+.B owner
+find the package owning a path
+.TP
+.B versions
+list versions
+Options: --json
+.TP
+.B why
+explain a mask or license decision
+.TP
+.B mask
+mask a package
+Options: --apply --approve-plan
+.TP
+.B license
+accept a package license
+Options: --accept --apply --approve-plan
+.TP
+.B fix
+prepare fixes for known masks
+Options: --keyword --license --use --apply --approve-plan
+.TP
+.B repo
+list, add, remove or sync repositories
+Options: list add remove sync --apply --approve-plan
+.TP
+.B binhost
+manage and audit binary hosts
+Options: list add remove build verify audit serve --deep --strict-use --keyring --json --apply --approve-plan
+.TP
+.B config
+review pending configuration
+Options: pending diff take-new keep-old merge merge3 --base --apply --approve-plan
+.TP
+.B world
+inspect and edit @world
+Options: list audit orphans add remove prune --apply --approve-plan
+.TP
+.B depclean
+preview or run depclean
+Options: --apply --approve-plan
+.TP
+.B rebuild
+rebuild @world
+Options: --apply --approve-plan
+.TP
+.B glsa
+check or fix GLSA advisories
+Options: check fix --apply --approve-plan
+.TP
+.B profile
+list, set or migrate profiles
+Options: list set migrate --apply --approve-plan
+.TP
+.B snapshot
+create, list or restore snapshots
+Options: list create undo --apply --approve-plan
+.TP
+.B package-env
+set package.env variables
+Options: set --apply --approve-plan
+.TP
+.B expand
+read or set USE_EXPAND values
+Options: set --apply --approve-plan
+.TP
+.B diagnose
+show the build log for a package
+.TP
+.B kernel
+rebuild modules and initramfs
+Options: rebuild --apply --approve-plan
+.TP
+.B service
+inspect or restart services
+Options: failed restart --apply --approve-plan
+.TP
+.B history
+show recent emerge history
+Options: --lines
+.TP
+.B news
+read Portage news (advisory only)
+Options: list read apply
+.TP
+.B qa
+run package QA
+.TP
+.B doctor
+check the environment
+Options: --json
+.TP
+.B impact
+preview update impact
+Options: --json
+.TP
+.B completion
+emit shell completion
+Options: bash zsh fish
+.TP
+.B tui
+open the interactive interface
+.SH EXIT STATUS
+0 success, 1 failure, 2 usage, 3 refusal, 4 permission, 5 stale, 6 unknown, 7 partial, 8 missing tool, 9 busy

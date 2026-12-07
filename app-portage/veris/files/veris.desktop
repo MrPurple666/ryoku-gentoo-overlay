@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Veris
+Comment=Preview-first Portage operations
+Exec=veris
+Terminal=true
+Categories=System;Settings;

@@ -1,0 +1,10 @@
+[Unit]
+Description=Refresh Limine boot entries from Snapper snapshots
+ConditionPathExists=/boot/EFI/BOOT/limine.conf
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/ryoku-limine-snapper-sync
+Nice=10
+IOSchedulingClass=idle

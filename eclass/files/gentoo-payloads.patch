@@ -1,0 +1,1026 @@
+diff --git a/gentoo/packages/bundles/gentoo.tsv b/gentoo/packages/bundles/gentoo.tsv
+new file mode 100644
+index 000000000..28c7c9298
+--- /dev/null
++++ b/gentoo/packages/bundles/gentoo.tsv
+@@ -0,0 +1,129 @@
++arch	gentoo	lanes	notes
++antimicrox	games-util/antimicrox	gaming	Gentoo package.
++asciiquarium	games-misc/asciiquarium	rice-showcase	Gentoo package.
++audacity	media-sound/audacity	the-influencer	Gentoo package.
++base-devel	-	developer-essentials	Gentoo has no base-devel atom; install build deps per package.
++blender	media-gfx/blender	the-influencer	Gentoo package.
++brave-bin	-	web-browsers	Not in the pinned Gentoo snapshot.
++btop	sys-process/btop	rice-showcase	
++bun	-	developer-essentials	Not packaged for Gentoo.
++cachyos-gaming-meta	-	cachyos-layer	Not packaged for Gentoo.
++cachyos-settings	-	cachyos-layer	Not packaged for Gentoo.
++cava	media-sound/cava	rice-showcase	
++cbonsai	-	rice-showcase	Not in the pinned Gentoo snapshot.
++chromium	www-client/chromium	web-browsers	
++clang	-	developer-essentials	Not in the pinned Gentoo snapshot.
++cloudflare-warp-bin	net-vpn/cloudflare-warp	vpn-networking	Gentoo package.
++cmake	-	developer-essentials	Not in the pinned Gentoo snapshot.
++cmatrix	app-misc/cmatrix	rice-showcase	Gentoo package.
++corectrl	app-misc/corectrl	gaming	Gentoo package.
++cowsay	games-misc/cowsay	rice-showcase	Gentoo package.
++curl	net-misc/curl	developer-essentials	
++darktable	media-gfx/darktable	the-influencer	Gentoo package.
++distroav	-	the-influencer	Not packaged for Gentoo.
++docker	app-containers/docker	developer-essentials	
++docker-compose	app-containers/docker-compose	developer-essentials	Gentoo package.
++dolphin-emu	games-emulation/dolphin	gaming	Gentoo package.
++dosbox	games-emulation/dosbox	gaming	Gentoo package.
++easyeffects	media-sound/easyeffects	the-influencer	
++fastfetch	app-misc/fastfetch	rice-showcase	
++fd	sys-apps/fd	developer-essentials	
++figlet	app-misc/figlet	rice-showcase	Gentoo package.
++firefox	www-client/firefox	web-browsers	
++vivaldi	www-client/vivaldi	web-browsers	Default browser of the Gentoo edition.
++firefox-developer-edition	-	web-browsers	Not packaged for Gentoo.
++fzf	app-shells/fzf	developer-essentials	
++game-devices-udev	-	gaming	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++gamemode	games-util/gamemode	gaming	
++gamescope	-	gaming	Not in the pinned Gentoo snapshot.
++gdb	dev-debug/gdb	developer-essentials	Gentoo package.
++gimp	media-gfx/gimp	the-influencer	Gentoo package.
++git	dev-vcs/git	developer-essentials	
++github-cli	-	developer-essentials	Not in the pinned Gentoo snapshot.
++go	dev-lang/go	developer-essentials,the-influencer	
++goverlay	-	gaming	Not packaged for Gentoo.
++gpu-screen-recorder	media-video/gpu-screen-recorder	the-influencer	Optional screen recorder.
++handbrake	media-video/handbrake	the-influencer	Gentoo package.
++heroic-games-launcher-bin	-	gaming	Not in the pinned Gentoo snapshot.
++inkscape	media-gfx/inkscape	the-influencer	Gentoo package.
++jdk-openjdk	virtual/jdk	developer-essentials	Gentoo package.
++jq	app-misc/jq	developer-essentials	
++kdenlive	kde-apps/kdenlive	the-influencer	Gentoo package.
++krita	media-gfx/krita	the-influencer	Gentoo package.
++lib32-gamemode	-	gaming	Not packaged for Gentoo.
++lib32-mangohud	-	gaming	Not packaged for Gentoo.
++lib32-vkd3d	-	gaming	Not packaged for Gentoo.
++libretro-beetle-psx-hw	-	gaming	Not in the pinned Gentoo snapshot.
++libretro-core-info	games-emulation/libretro-info	gaming	Gentoo package.
++libretro-genesis-plus-gx	-	gaming	Not in the pinned Gentoo snapshot.
++libretro-mesen	-	gaming	Not in the pinned Gentoo snapshot.
++libretro-mupen64plus-next	-	gaming	Not in the pinned Gentoo snapshot.
++libretro-snes9x	games-emulation/libretro-snes9x	gaming	Gentoo package.
++librewolf	-	web-browsers	Not in the pinned Gentoo snapshot.
++linux-cachyos	-	cachyos-layer	Not packaged for Gentoo.
++linux-cachyos-headers	-	cachyos-layer	Not packaged for Gentoo.
++linux-headers	sys-kernel/linux-headers	the-influencer	
++lldb	-	developer-essentials	Not in the pinned Gentoo snapshot.
++lolcat	games-misc/lolcat	rice-showcase	Gentoo package.
++losslesscut-bin	media-video/lossless-cut-bin	the-influencer	Gentoo package.
++lutris	games-util/lutris	gaming	Gentoo package.
++mame	games-emulation/mame	gaming	Gentoo package.
++mangohud	games-util/mangohud	gaming	
++melonds	games-emulation/melonds	gaming	Gentoo package.
++mgba-qt	games-emulation/mgba	gaming	Gentoo package.
++mullvad-vpn-bin	-	vpn-networking	Not packaged for Gentoo.
++networkmanager-openvpn	net-vpn/networkmanager-openvpn	vpn-networking	Gentoo package.
++networkmanager-strongswan	net-vpn/networkmanager-strongswan	vpn-networking	Gentoo package.
++ninja	dev-build/ninja	developer-essentials	Gentoo package.
++nodejs	net-libs/nodejs	developer-essentials,ryoku-zed-theme	
++noise-suppression-for-voice	media-libs/noise-suppression-for-voice	the-influencer	Gentoo package.
++npm	net-libs/nodejs	developer-essentials,the-influencer	
++obs-backgroundremoval	-	the-influencer	Not packaged for Gentoo.
++obs-pipewire-audio-capture	-	the-influencer	Not packaged for Gentoo.
++obs-studio	media-video/obs-studio	the-influencer	Gentoo package.
++obs-vkcapture	-	the-influencer	Not packaged for Gentoo.
++openvpn	net-vpn/openvpn	vpn-networking	Gentoo package.
++owncast-bin	-	the-influencer	Not in the pinned Gentoo snapshot.
++pcsx2	games-emulation/pcsx2	gaming	Gentoo package.
++pipes.sh	-	rice-showcase	Not in the pinned Gentoo snapshot.
++ppsspp	games-emulation/ppsspp	gaming	Gentoo package.
++proton-vpn-gtk-app	net-vpn/proton-vpn-gtk-app	vpn-networking	Gentoo package.
++protontricks	-	gaming	Not in the pinned Gentoo snapshot.
++protonup-qt	-	gaming	Not in the pinned Gentoo snapshot.
++python	dev-lang/python	developer-essentials	
++python-pip	dev-python/pip	developer-essentials	
++qprompt	-	the-influencer	Not in the pinned Gentoo snapshot.
++reaper	-	the-influencer	Not in the pinned Gentoo snapshot.
++retroarch	-	gaming	Not in the pinned Gentoo snapshot.
++ripgrep	sys-apps/ripgrep	developer-essentials	
++rpcs3-bin	games-emulation/rpcs3	gaming	Gentoo package.
++rustup	-	developer-essentials	Not in the pinned Gentoo snapshot.
++ryotunes	-	ryotunes	Not in the pinned Gentoo snapshot.
++sc-controller	games-util/sc-controller	gaming	Gentoo package.
++scummvm	-	gaming	Not in the pinned Gentoo snapshot.
++scx-scheds	sys-kernel/scx	cachyos-layer	Gentoo package.
++shotcut	media-video/shotcut	the-influencer	Gentoo package.
++sl	-	rice-showcase	Not packaged for Gentoo.
++steam	-	cachyos-layer,gaming	Not in the pinned Gentoo snapshot.
++subtitleedit	-	the-influencer	Not in the pinned Gentoo snapshot.
++tmux	app-misc/tmux	developer-essentials	Gentoo package.
++toilet	app-misc/toilet	rice-showcase	Gentoo package.
++ttf-ms-fonts	-	ms-fonts	Not in the pinned Gentoo snapshot.
++ttf-vista-fonts	-	ms-fonts	Not in the pinned Gentoo snapshot.
++tty-clock	app-misc/tty-clock	rice-showcase	Gentoo package.
++umu-launcher	games-util/umu-launcher	gaming	Gentoo package.
++upscayl-bin	-	the-influencer	Not in the pinned Gentoo snapshot.
++v4l2loopback-dkms	media-video/v4l2loopback	the-influencer	
++vesktop-bin	-	gaming	Not in the pinned Gentoo snapshot.
++visual-studio-code-bin	app-editors/vscode	developer-essentials	Gentoo package.
++vkbasalt	media-gfx/vkBasalt	gaming	Gentoo package.
++vkd3d	app-emulation/vkd3d-proton	gaming	Gentoo package.
++wf-recorder	gui-apps/wf-recorder	the-influencer	Gentoo package.
++wget	net-misc/wget	developer-essentials	Gentoo package.
++whisper-cpp	-	the-influencer	Not packaged for Gentoo.
++wine	virtual/wine	gaming	Gentoo package.
++winetricks	app-emulation/winetricks	gaming	Gentoo package.
++wireguard-tools	net-vpn/wireguard-tools	vpn-networking	Gentoo package.
++wl-screenrec	-	the-influencer	Not in the pinned Gentoo snapshot.
++yt-dlp	net-misc/yt-dlp	the-influencer	
++zen-browser-bin	-	web-browsers	Not in the pinned Gentoo snapshot.
+diff --git a/gentoo/packages/translations.tsv b/gentoo/packages/translations.tsv
+new file mode 100644
+index 000000000..1be4a9169
+--- /dev/null
++++ b/gentoo/packages/translations.tsv
+@@ -0,0 +1,350 @@
++arch	gentoo	lanes	notes
++adw-gtk-theme	x11-themes/adw-gtk3	desktop	
++adwaita-icon-theme	x11-themes/adwaita-icon-theme	desktop	
++alsa-lib	media-libs/alsa-lib	desktop	
++alsa-utils	media-sound/alsa-utils	desktop	
++amd-ucode	sys-firmware/amd-microcode	hardware:amd	
++android-tools	dev-util/android-tools	optional	
++apple_cursor	-	extra	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++asusctl	-	optional	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++avahi	net-dns/avahi	optional	
++base	sys-apps/baselayout	system	Gentoo has no base meta atom; use @system.
++base-devel	-	system	Gentoo has no base-devel atom; install build deps per package.
++bash	app-shells/bash	desktop	
++bash-completion	app-shells/bash-completion	desktop	
++bat	sys-apps/bat	desktop	
++blesh	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++bluez	net-wireless/bluez	desktop	
++bluez-utils	-	desktop	Not packaged for the Gentoo alpha.
++brightnessctl	app-misc/brightnessctl	desktop	
++broadcom-bt-firmware	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++btop	sys-process/btop	desktop	
++btrfs-progs	sys-fs/btrfs-progs	system	
++calf	media-plugins/calf	desktop	
++catppuccin-cursors-mocha	-	extra	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++cava	media-sound/cava	desktop	
++chromium	www-client/chromium	desktop	
++cmake	dev-util/cmake	optional	
++cryptsetup	sys-fs/cryptsetup	system	
++curl	net-misc/curl	desktop	
++dav1d	media-libs/dav1d	desktop	
++dbus	sys-apps/dbus	optional	
++ddcutil	app-misc/ddcutil	desktop	
++desktop-file-utils	dev-util/desktop-file-utils	desktop	
++dkms	sys-kernel/dkms	desktop	
++docker	app-containers/docker	desktop	
++dolphin	kde-apps/dolphin	optional	
++dualsensectl	-	optional	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++dosfstools	sys-fs/dosfstools	system	
++easyeffects	media-sound/easyeffects	desktop	
++edk2-ovmf	sys-firmware/edk2-ovmf	desktop	
++efibootmgr	sys-boot/efibootmgr	system	
++eza	sys-apps/eza	desktop	
++fastfetch	app-misc/fastfetch	desktop	
++fd	sys-apps/fd	desktop	
++ffmpeg	media-video/ffmpeg	desktop	
++firefox	www-client/firefox	desktop	
++fish	app-shells/fish	desktop	
++flatpak	sys-apps/flatpak	desktop	
++freerdp	net-misc/freerdp	optional	
++fuzzel	gui-apps/fuzzel	desktop	
++fzf	app-shells/fzf	desktop	
++game-devices-udev	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++gamemode	games-util/gamemode	desktop	
++gamescope	games-util/gamescope	desktop	
++gcc	sys-devel/gcc	desktop	
++gcc-libs	sys-devel/gcc	desktop	
++git	dev-vcs/git	desktop	
++github-cli	dev-vcs/gh	desktop	
++glibc	sys-libs/glibc	desktop	
++gnome-keyring	gnome-base/gnome-keyring	desktop	
++gnome-themes-extra	x11-themes/gnome-themes-standard	desktop	Adwaita comes from the standard theme set on Gentoo.
++go	dev-lang/go	dev	
++gpk	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++gpu-screen-recorder	media-video/gpu-screen-recorder	desktop	Optional screen recorder.
++grim	gui-apps/grim	desktop	
++gst-libav	media-plugins/gst-plugins-libav	desktop	-
++gst-plugins-bad	media-libs/gst-plugins-bad	desktop	
++gst-plugins-base	media-libs/gst-plugins-base	desktop	
++gst-plugins-good	media-libs/gst-plugins-good	desktop	
++gst-plugins-ugly	media-libs/gst-plugins-ugly	desktop	
++gtk3	x11-libs/gtk+:3	desktop	
++gtk4	x11-libs/gtk+:4	hyprland	
++gtk4-layer-shell	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++gum	-	desktop	Not packaged for the Gentoo alpha; some installer prompts fall back.
++hidapi	dev-libs/hidapi	optional	
++hypr-dynamic-cursors	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++hyprglass	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++hyprgrass	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++hypridle	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++hyprland	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++hyprland-preview-share-picker	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++hyprlang	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++hyprpicker	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++hyprpolkitagent	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++hyprsunset	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++hyprtoolkit	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++hyprutils	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++imagemagick	media-gfx/imagemagick	desktop	
++imgborders	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++inetutils	net-misc/inetutils	optional	
++inotify-tools	sys-fs/inotify-tools	desktop	
++intel-media-driver	media-libs/libva-intel-media-driver	hardware:intel	-
++intel-ucode	sys-firmware/intel-microcode	hardware:intel	
++inter-font	media-fonts/inter	desktop	
++iw	net-wireless/iw	desktop	
++iwd	net-wireless/iwd	desktop	
++jq	app-misc/jq	desktop	
++kdialog	kde-apps/kdialog	optional	
++kdeconnect	kde-misc/kdeconnect	optional	
++khal	app-misc/khal	desktop	
++kitty	x11-terms/kitty	desktop	
++lazygit	dev-vcs/lazygit	desktop	
++lib32-gcc-libs	-	desktop	32-bit gaming stack is out of scope for the alpha.
++lib32-libdrm	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++lib32-libglvnd	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++lib32-libva	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++lib32-mesa	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++lib32-nvidia-utils	-	hardware:nvidia	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++lib32-vulkan-icd-loader	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++lib32-vulkan-intel	-	hardware:intel	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++lib32-vulkan-nouveau	-	optional	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++lib32-vulkan-radeon	-	hardware:amd	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++lib32-vulkan-swrast	-	hardware:vm	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++libcanberra	media-libs/libcanberra	optional	
++libdrm	x11-libs/libdrm	desktop	
++libgcc	-	desktop	No Gentoo atom confirmed for the alpha.
++libglvnd	media-libs/libglvnd	desktop	
++libisoburn	dev-libs/libisoburn	optional	
++libnotify	x11-libs/libnotify	desktop	
++libpulse	media-libs/libpulse	desktop	
++libqalculate	sci-libs/libqalculate	desktop	
++librsvg	gnome-base/librsvg	desktop	
++libstdc++	sys-devel/gcc	hyprland	
++libusb	dev-libs/libusb	optional	
++libva	media-libs/libva	desktop	
++libvirt	app-emulation/libvirt	optional	
++libxcb	x11-libs/libxcb	desktop	
++libxkbcommon	x11-libs/libxkbcommon	desktop	
++libyuv	media-libs/libyuv	desktop	
++limine	sys-boot/limine	system	
++limine-mkinitcpio-hook	-	system	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++limine-snapper-sync	app-admin/ryoku-limine-snapper-sync	system	Ryoku snapshots-to-Limine helper.
++linux	sys-kernel/gentoo-kernel-bin	system	
++linux-firmware	sys-kernel/linux-firmware	system	
++linux-headers	sys-kernel/linux-headers	desktop	
++localsend-bin	-	extra	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++looking-glass	-	optional	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++lsp-plugins-lv2	media-libs/lsp-plugins	desktop	
++lua	dev-lang/lua	optional	
++make	sys-devel/make	optional	
++mangohud	games-util/mangohud	desktop	
++matugen	x11-misc/matugen	desktop	
++mesa	media-libs/mesa	desktop	
++mise	-	dev	Not packaged for the Gentoo alpha.
++mkinitcpio	sys-kernel/dracut	system	
++mpv	media-video/mpv	desktop	
++mpv-mpris	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++nautilus	gnome-base/nautilus	desktop	
++nautilus-python	gnome-extra/nautilus-python	desktop	
++neovim	app-editors/neovim	desktop	
++networkmanager	net-misc/networkmanager	desktop	
++nftables	net-firewall/nftables	desktop	
++niri	gui-wm/niri	desktop	
++nodejs	net-libs/nodejs	desktop,dev	
++noto-fonts	media-fonts/noto	desktop	
++noto-fonts-cjk	media-fonts/noto-cjk	desktop	
++noto-fonts-emoji	media-fonts/noto-emoji	desktop	
++npm	net-libs/nodejs	dev	
++nvibrant-bin	x11-misc/nvibrant	extra	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++nvidia-utils	x11-drivers/nvidia-drivers	hardware:nvidia	
++openrgb	app-misc/openrgb	desktop	
++otf-space-grotesk	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++pacman	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++pacman-contrib	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++pam-fprint-grosshack	-	extra	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++pam-u2f	sys-auth/pam_u2f	desktop	
++papirus-icon-theme	x11-themes/papirus-icon-theme	desktop	
++pavucontrol	media-sound/pavucontrol	optional	
++pciutils	sys-apps/pciutils	desktop	
++phinger-cursors	-	extra	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++picocom	-	optional	No Gentoo atom confirmed for the alpha.
++pipewire	media-video/pipewire	desktop	
++pipewire-alsa	media-video/pipewire	desktop	
++pipewire-audio	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++pipewire-pulse	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++plasma-integration	-	optional	No Gentoo atom confirmed for the alpha.
++playerctl	media-sound/playerctl	desktop	
++plymouth	sys-boot/plymouth	system	
++polkit	sys-auth/polkit	desktop	
++power-profiles-daemon	sys-power/power-profiles-daemon	desktop	
++prowl	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++python	dev-lang/python	desktop,dev	
++python-dbus	dev-python/dbus-python	optional	
++python-gobject	dev-python/pygobject	optional	
++python-pillow	dev-python/pillow	optional	
++python-pip	dev-python/pip	dev	
++python-pipx	dev-python/pipx	dev	
++qemu-desktop	app-emulation/qemu	desktop	
++qmk-hid	-	optional	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++qrencode	media-gfx/qrencode	desktop	
++qt5-wayland	dev-qt/qtwayland:5	desktop	
++qt6-5compat	dev-qt/qt5compat:6	desktop	
++qt6-base	dev-qt/qtbase:6	desktop	
++qt6-declarative	dev-qt/qtdeclarative:6	desktop	
++qt6-imageformats	dev-qt/qtimageformats:6	desktop	
++qt6-multimedia	dev-qt/qtmultimedia:6	desktop	
++qt6-multimedia-ffmpeg	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++qt6-quick3d	dev-qt/qtquick3d:6	desktop	
++qt6-svg	dev-qt/qtsvg:6	desktop	
++qt6-wayland	dev-qt/qtwayland:6	desktop	
++qt6ct	gui-apps/qt6ct	desktop	
++quickemu	-	optional	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++quickshell	gui-apps/quickshell	desktop	
++ripgrep	sys-apps/ripgrep	desktop	
++rtkit	sys-auth/rtkit	desktop	
++rust	dev-lang/rust	desktop	
++ryoku	app-admin/ryoku-cli	desktop	
++ryoku-blobs	gui-apps/ryoku-blobs	desktop	
++ryoku-cursor-material	x11-themes/ryoku-cursor-material	desktop	Optional Material Bibata cursor.
++ryoku-cursors	x11-themes/bibata-xcursors	desktop	Bibata cursor theme; Ryoku package is the same set.
++ryoku-desktop	gui-apps/ryoku-desktop	desktop	
++ryoku-desktop-compositor	virtual/ryoku-desktop-compositor	desktop	
++ryoku-desktop-hyprland	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++ryoku-desktop-niri	gui-apps/ryoku-desktop-niri	desktop	
++ryoku-desktop-wayfire	-	wayfire	Niri-only edition; this compositor is intentionally unavailable.
++ryoku-hub	gui-apps/ryoku-hub	desktop	
++ryoku-hypr-plugins	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++ryoku-keyring	-	desktop	Gentoo trust is the binhost GPG key, not a package.
++ryoku-keysounds	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++ryoku-keysounds-niri	gui-apps/ryoku-keysounds-niri	optional	Optional key sounds for niri.
++ryoku-keysounds-profiles	gui-apps/ryoku-keysounds-profiles	optional	Shared key-sound profiles and importer.
++ryoku-oh-my-zsh	app-shells/ryoku-oh-my-zsh	desktop	Optional Oh My Zsh framework.
++ryoku-palette-bridge	gui-apps/ryoku-palette-bridge	desktop	
++ryogami	gui-apps/ryogami	desktop	Desktop wallpaper daemon.
++ryoku-rashin	-	desktop	Optional agent OS is out of scope for the alpha.
++ryoku-shell	gui-apps/ryoku-shell	desktop	
++ryomanager	app-misc/ryomanager	optional	Optional GTK system monitor.
++ryotunes	media-sound/ryotunes	optional	Optional native music client.
++scrcpy	app-misc/scrcpy	optional	
++sdbus-cpp	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++sddm	-	desktop	The Gentoo edition uses greetd.
++shaderc	media-libs/shaderc	desktop	
++skwd-paper-bin	gui-apps/skwd-paper-bin	desktop	Optional Wallpaper Engine renderer.
++slurp	gui-apps/slurp	desktop	
++snap-pac	-	system	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++snapper	app-backup/snapper	desktop,system	
++socat	net-misc/socat	desktop	
++songrec	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++spice-gtk	-	optional	No Gentoo atom confirmed for the alpha.
++sqlite	dev-db/sqlite	optional	
++starship	app-shells/starship	desktop	
++steam	-	desktop	Gaming is out of scope for the alpha.
++steamcmd	-	optional	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++sudo	app-admin/sudo	system	
++swtpm	app-crypt/swtpm	optional	
++syntax-highlighting	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++tesseract	app-misc/tesseract	desktop	
++tesseract-data-eng	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++thunar	xfce-base/thunar	optional	
++tigervnc	net-misc/tigervnc	optional	
++translate-shell	app-i18n/translate-shell	desktop	
++ttf-firacode-nerd	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++ttf-fraunces-variable	-	extra	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++ttf-hack-nerd	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++ttf-jetbrains-mono-nerd	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++ttf-maple-mono-nf	media-fonts/maple-mono	desktop	Optional Nerd Font face.
++ttf-material-symbols-variable	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++ttf-readex-pro	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++ttf-rubik-vf	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++udev	-	desktop	systemd provides udev on the Gentoo systemd profile.
++upower	sys-power/upower	desktop	
++util-linux-libs	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++uv	dev-python/uv	desktop	
++v4l2loopback-dkms	media-video/v4l2loopback	optional	
++vdirsyncer	app-misc/vdirsyncer	desktop	
++vimix-cursors	-	desktop	No Gentoo atom confirmed for the alpha.
++virglrenderer	media-libs/virglrenderer	desktop	
++voxtype-bin	-	extra	No Gentoo atom confirmed for the alpha.
++vulkan-icd-loader	media-libs/vulkan-loader	desktop	
++vulkan-intel	media-libs/vulkan-loader	hardware:intel	Mesa provides the Intel Vulkan ICD on Gentoo.
++vulkan-radeon	media-libs/vulkan-loader	hardware:amd	Mesa provides the RADV Vulkan ICD on Gentoo.
++vulkan-swrast	media-libs/vulkan-loader	hardware:vm	Mesa provides lavapipe on Gentoo.
++waifu2x-ncnn-vulkan	media-gfx/waifu2x-ncnn-vulkan	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++wayfire	-	wayfire	Niri-only edition; this compositor is intentionally unavailable.
++wayland	dev-libs/wayland	desktop	
++webkit2gtk-4.1	net-libs/webkit-gtk:4.1	desktop	
++weston	dev-libs/weston	desktop	
++wireless-regdb	sys-kernel/wireless-regdb	desktop	
++wireplumber	media-video/wireplumber	desktop	
++wl-clip-persist	gui-apps/wl-clip-persist	desktop	
++wl-clipboard	gui-apps/wl-clipboard	desktop	
++wlopm	-	wayfire	Niri-only edition; this compositor is intentionally unavailable.
++wlr-randr	-	wayfire	Niri-only edition; this compositor is intentionally unavailable.
++wlsunset	gui-apps/wlsunset	desktop	
++wpa_supplicant	net-wireless/wpa_supplicant	desktop	
++wtype	gui-apps/wtype	desktop	
++xcb-util-cursor	x11-libs/xcb-util-cursor	desktop	
++xdg-desktop-portal	sys-apps/xdg-desktop-portal	hyprland	
++xdg-desktop-portal-gnome	sys-apps/xdg-desktop-portal-gnome	desktop	
++xdg-desktop-portal-gtk	sys-apps/xdg-desktop-portal-gtk	desktop	
++xdg-desktop-portal-hyprland	-	hyprland	Niri-only edition; this compositor is intentionally unavailable.
++xdg-desktop-portal-wlr	-	wayfire	Niri-only edition; this compositor is intentionally unavailable.
++xdg-user-dirs	x11-misc/xdg-user-dirs	desktop	
++xdg-utils	x11-misc/xdg-utils	desktop	
++xorg-xcursorgen	x11-apps/xcursorgen	desktop	
++xorg-xwayland	x11-base/xwayland	desktop	
++xpadneo-dkms	-	desktop	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++xwayland-satellite	gui-apps/xwayland-satellite	desktop	
++yay	-	optional	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++yay-bin	-	extra	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++yazi	app-misc/yazi	desktop	
++yt-dlp	net-misc/yt-dlp	desktop	
++zbar	media-gfx/zbar	desktop	
++zen-browser-bin	-	extra	Not packaged for the Gentoo alpha; see docs/MATRIZ_DEPENDENCIAS.md.
++zenity	gnome-extra/zenity	desktop	
++zlib	sys-libs/zlib	desktop	
++zoxide	app-shells/zoxide	desktop	
++zsh	app-shells/zsh	desktop	
++zsh-autosuggestions	app-shells/zsh-autosuggestions	desktop	
++zsh-history-substring-search	app-shells/zsh-history-substring-search	desktop	
++zsh-syntax-highlighting	app-shells/zsh-syntax-highlighting	desktop	
++greetd	gui-libs/greetd	desktop	
++tuigreet	gui-apps/tuigreet	desktop	
++sof-firmware	sys-firmware/sof-firmware	hardware:intel	-
++alsa-firmware	sys-firmware/alsa-firmware	hardware	-
++intel-microcode	sys-firmware/intel-microcode	hardware:intel	-
++libva-intel-media-driver	media-libs/libva-intel-media-driver	hardware:intel	-
++docker-compose	app-containers/docker-compose	optional	-
++jdk-openjdk	dev-java/openjdk:25	developer-essentials	-
++jdk17-openjdk	dev-java/openjdk:17	developer-essentials	-
++jdk21-openjdk	dev-java/openjdk:21	developer-essentials	-
++gradle	dev-java/gradle-bin	developer-essentials	-
++maven	dev-java/maven-bin	developer-essentials	-
++kotlin	dev-lang/kotlin-bin	developer-essentials	-
++php	dev-lang/php	developer-essentials	-
++composer	dev-php/composer	developer-essentials	-
++rustup	dev-util/rustup	developer-essentials	-
++bun	dev-lang/bun-bin	developer-essentials	-
++emacs	app-editors/emacs	developer-essentials	-
++visual-studio-code-bin	app-editors/vscode	developer-essentials	Gentoo's open-source VSCode build.
++jdtls	dev-java/jdtls-bin	developer-essentials	-
++kotlin-language-server-git	dev-util/kotlin-language-server	developer-essentials	-
++valgrind	dev-debug/valgrind	developer-essentials	-
++arm-none-eabi-gcc	-	developer-essentials	Use sys-devel/crossdev to build the ARM toolchain.
++arm-none-eabi-newlib	-	developer-essentials	Use sys-devel/crossdev to build the ARM toolchain.
++tailscale	net-vpn/tailscale	vpn-networking	-
++openvpn	net-vpn/openvpn	vpn-networking	-
++nfs-utils	net-fs/nfs-utils	optional	-
++samba	net-fs/samba	optional	-
++dnsmasq	net-dns/dnsmasq	optional	-
++bind	net-dns/bind	optional	-
++btrfs-assistant	app-admin/btrfs-assistant	system	-
++xfsprogs	sys-fs/xfsprogs	system	-
++f2fs-tools	sys-fs/f2fs-tools	system	-
++exfatprogs	sys-fs/exfatprogs	system	-
++mdadm	sys-fs/mdadm	system	-
++dmraid	sys-fs/dmraid	system	-
++jfsutils	sys-fs/jfsutils	system	-
++nilfs-utils	sys-fs/nilfs-utils	system	-
++vivaldi	www-client/vivaldi	web-browsers	Default browser of the Gentoo edition.
+diff --git a/release/packages/ryogami/payload.sh b/release/packages/ryogami/payload.sh
+index 43d6f2a2c..b10325c60 100755
+--- a/release/packages/ryogami/payload.sh
++++ b/release/packages/ryogami/payload.sh
+@@ -21,21 +21,22 @@ build)
+ 		"$RYOKU_SRC/ryoku/shell/ryogami/picker/build.sh" "$RYOKU_BUILD_DIR/qml"
+ 	;;
+ install)
+-	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit}
+-	init=${3:?usage: payload.sh install DESTDIR systemd|runit}
++	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
++	init=${3:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
+ 	case "$init" in
+-	systemd|runit) ;;
++	systemd|runit|gentoo) ;;
+ 	*) printf 'payload.sh: unsupported init system: %s\n' "$init" >&2; exit 2 ;;
+ 	esac
+ 	install -Dm755 "$RYOKU_BUILD_DIR/ryogami" "$destdir/usr/bin/ryogami"
+ 	install -Dm755 "$RYOKU_BUILD_DIR/ryogami-live" "$destdir/usr/bin/ryogami-live"
+-	if [ "$init" = systemd ]; then
++	if [ "$init" = systemd ] || [ "$init" = gentoo ]; then
+ 		install -Dm644 "$RYOKU_SRC/ryoku/shell/systemd/user/ryogami.service" \
+ 			"$destdir/usr/lib/systemd/user/ryogami.service"
+ 	fi
+-	install -dm755 "$destdir/usr/lib/qt6/qml/Ryoku/Ryogami"
+-	cp -a "$RYOKU_BUILD_DIR/qml/Ryoku/Ryogami/." "$destdir/usr/lib/qt6/qml/Ryoku/Ryogami/"
+-	chmod -R u=rwX,go=rX "$destdir/usr/lib/qt6"
++	qml_root="${RYOKU_QMLDIR:-/usr/lib/qt6/qml}"
++	install -dm755 "$destdir$qml_root/Ryoku/Ryogami"
++	cp -a "$RYOKU_BUILD_DIR/qml/Ryoku/Ryogami/." "$destdir$qml_root/Ryoku/Ryogami/"
++	chmod -R u=rwX,go=rX "$destdir$qml_root"
+ 	install -Dm644 "$RYOKU_SRC/ryoku/shell/ryogami/picker/shell.qml" \
+ 		"$destdir/usr/share/ryogami/shell.qml"
+ 	install -Dm644 "$RYOKU_SRC/ryoku/shell/ryogami/picker/data/ryogami.desktop" \
+@@ -48,7 +49,7 @@ install)
+ 		"$RYOKU_SRC"/ryoku/shell/ryogami/picker/qml/theme/fonts/*.txt
+ 	;;
+ *)
+-	printf 'usage: payload.sh build | install DESTDIR systemd|runit\n' >&2
++	printf 'usage: payload.sh build | install DESTDIR systemd|runit|gentoo\n' >&2
+ 	exit 2
+ 	;;
+ esac
+diff --git a/release/packages/ryoku-blobs/payload.sh b/release/packages/ryoku-blobs/payload.sh
+index aa2b920fc..468c1708c 100755
+--- a/release/packages/ryoku-blobs/payload.sh
++++ b/release/packages/ryoku-blobs/payload.sh
+@@ -18,20 +18,21 @@ build)
+ 		"$RYOKU_SRC/ryoku/shell/plugin/build.sh" "$RYOKU_BUILD_DIR/qml"
+ 	;;
+ install)
+-	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit}
+-	init=${3:?usage: payload.sh install DESTDIR systemd|runit}
++	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
++	init=${3:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
+ 	case "$init" in
+-	systemd|runit) ;;
++	systemd|runit|gentoo) ;;
+ 	*) printf 'payload.sh: unsupported init system: %s\n' "$init" >&2; exit 2 ;;
+ 	esac
++	qml_root="${RYOKU_QMLDIR:-/usr/lib/qt6/qml}"
+ 	for module in Blobs Spatial3D; do
+-		install -dm755 "$destdir/usr/lib/qt6/qml/Ryoku/$module"
+-		cp -a "$RYOKU_BUILD_DIR/qml/Ryoku/$module/." "$destdir/usr/lib/qt6/qml/Ryoku/$module/"
++		install -dm755 "$destdir$qml_root/Ryoku/$module"
++		cp -a "$RYOKU_BUILD_DIR/qml/Ryoku/$module/." "$destdir$qml_root/Ryoku/$module/"
+ 	done
+-	chmod -R u=rwX,go=rX "$destdir/usr/lib/qt6"
++	chmod -R u=rwX,go=rX "$destdir$qml_root"
+ 	;;
+ *)
+-	printf 'usage: payload.sh build | install DESTDIR systemd|runit\n' >&2
++	printf 'usage: payload.sh build | install DESTDIR systemd|runit|gentoo\n' >&2
+ 	exit 2
+ 	;;
+ esac
+diff --git a/release/packages/ryoku-desktop-hyprland/payload.sh b/release/packages/ryoku-desktop-hyprland/payload.sh
+index 8ed52c7f2..dbbb0b38f 100755
+--- a/release/packages/ryoku-desktop-hyprland/payload.sh
++++ b/release/packages/ryoku-desktop-hyprland/payload.sh
+@@ -35,9 +35,9 @@ install_payload() {
+ 
+   install -Dm755 "$RYOKU_BUILD_DIR/ryoku-wm-hyprland" \
+     "$pkgdir/usr/bin/ryoku-wm-hyprland"
+-  install -d "$pkgdir/usr/lib/qt6/qml/Ryoku/Wm/Hyprland"
++  install -d "$pkgdir${RYOKU_QMLDIR:-/usr/lib/qt6/qml}/Ryoku/Wm/Hyprland"
+   cp -a "$_repo/ryoku/wm/hyprland/qml/." \
+-    "$pkgdir/usr/lib/qt6/qml/Ryoku/Wm/Hyprland/"
++    "$pkgdir${RYOKU_QMLDIR:-/usr/lib/qt6/qml}/Ryoku/Wm/Hyprland/"
+ }
+ 
+ case "${1:-}" in
+@@ -51,13 +51,13 @@ build)
+     pkgdir=${2:?install requires a destination root}
+     RYOKU_INIT_MODE=${3:?install requires systemd or runit}
+     case "$RYOKU_INIT_MODE" in
+-      systemd|runit) ;;
++      systemd|runit|gentoo) ;;
+       *) printf 'unsupported init mode: %s\n' "$RYOKU_INIT_MODE" >&2; exit 2 ;;
+     esac
+     install_payload
+     ;;
+   *)
+-    printf 'usage: %s <build|install DESTDIR systemd|runit>\n' "$0" >&2
++    printf 'usage: %s <build|install DESTDIR systemd|runit|gentoo>\n' "$0" >&2
+     exit 2
+     ;;
+ esac
+diff --git a/release/packages/ryoku-desktop-niri/payload.sh b/release/packages/ryoku-desktop-niri/payload.sh
+index 3e3b0bda8..79f5f2615 100755
+--- a/release/packages/ryoku-desktop-niri/payload.sh
++++ b/release/packages/ryoku-desktop-niri/payload.sh
+@@ -40,7 +40,7 @@ package() {
+   # directory keeps package staging out of the checkout.
+   install -Dm755 "$RYOKU_BUILD_DIR/ryoku-wm-niri" \
+     "$pkgdir/usr/bin/ryoku-wm-niri"
+-  if [[ $RYOKU_INIT_MODE == systemd ]]; then
++  if [[ $RYOKU_INIT_MODE == systemd || $RYOKU_INIT_MODE == gentoo ]]; then
+     # The systemd session orders the config bootstrap ahead of niri so the
+     # compositor never reads its own defaults on first login.
+     install -Dm644 "$_repo/ryoku/shell/systemd/user/niri.service.d/ryoku-bootstrap.conf" \
+@@ -58,13 +58,13 @@ build)
+     pkgdir=${2:?install requires a destination root}
+     RYOKU_INIT_MODE=${3:?install requires systemd or runit}
+     case "$RYOKU_INIT_MODE" in
+-      systemd|runit) ;;
++      systemd|runit|gentoo) ;;
+       *) printf 'unsupported init mode: %s\n' "$RYOKU_INIT_MODE" >&2; exit 2 ;;
+     esac
+     package
+     ;;
+   *)
+-    printf 'usage: %s <build|install DESTDIR systemd|runit>\n' "$0" >&2
++    printf 'usage: %s <build|install DESTDIR systemd|runit|gentoo>\n' "$0" >&2
+     exit 2
+     ;;
+ esac
+diff --git a/release/packages/ryoku-desktop/payload.sh b/release/packages/ryoku-desktop/payload.sh
+index 65d3fa646..7600eec15 100755
+--- a/release/packages/ryoku-desktop/payload.sh
++++ b/release/packages/ryoku-desktop/payload.sh
+@@ -53,6 +53,7 @@ install_runit_payload() {
+ 
+ package() {
+   local cfg="$pkgdir/usr/share/ryoku/config"
++  local qml_root="${RYOKU_QMLDIR:-/usr/lib/qt6/qml}"
+   install -Dm644 "$_repo/system/services/manifest.tsv" \
+     "$pkgdir/usr/share/ryoku/services.tsv"
+ 
+@@ -141,21 +142,21 @@ EOF
+   # Ryoku.PluginKit: the signature QML kit a shell plugin imports for its
+   # content. pure QML, lives on the system import path next to Ryoku.Blobs so
+   # plugins (loaded from outside the shell tree) can import it.
+-  install -d "$pkgdir/usr/lib/qt6/qml/Ryoku/PluginKit"
+-  cp -a "$_repo/ryoku/shell/quickshell/plugins/kit/." "$pkgdir/usr/lib/qt6/qml/Ryoku/PluginKit/"
+-  rm -f "$pkgdir/usr/lib/qt6/qml/Ryoku/PluginKit/install.sh"
++  install -d "$pkgdir$qml_root/Ryoku/PluginKit"
++  cp -a "$_repo/ryoku/shell/quickshell/plugins/kit/." "$pkgdir$qml_root/Ryoku/PluginKit/"
++  rm -f "$pkgdir$qml_root/Ryoku/PluginKit/install.sh"
+ 
+   # Ryoku.Ui: the design system the shell, the Hub and the apps all import.
+-  # In /usr/lib/qt6/qml so Qt resolves it without an import path, whichever
+-  # way a surface was launched.
+-  install -d "$pkgdir/usr/lib/qt6/qml/Ryoku/Ui"
+-  cp -a "$_repo/ryoku/ui/." "$pkgdir/usr/lib/qt6/qml/Ryoku/Ui/"
++  # On the Qt import path so Qt resolves it without any consumer-set path,
++  # whichever way a surface was launched. Gentoo's libdir is lib64.
++  install -d "$pkgdir$qml_root/Ryoku/Ui"
++  cp -a "$_repo/ryoku/ui/." "$pkgdir$qml_root/Ryoku/Ui/"
+   # install.sh is an authoring-time helper, not runtime QML, so it stays off
+   # the Qt import path. The catalog it used to carry now lives once at
+   # /usr/share/ryoku/i18n, which every runtime reads.
+-  rm -f "$pkgdir/usr/lib/qt6/qml/Ryoku/Ui/install.sh"
+-  rm -rf "$pkgdir/usr/lib/qt6/qml/Ryoku/Ui/__pycache__"
+-  chmod -R u=rwX,go=rX "$pkgdir/usr/lib/qt6/qml/Ryoku/PluginKit"
++  rm -f "$pkgdir$qml_root/Ryoku/Ui/install.sh"
++  rm -rf "$pkgdir$qml_root/Ryoku/Ui/__pycache__"
++  chmod -R u=rwX,go=rX "$pkgdir$qml_root/Ryoku/PluginKit"
+ 
+   # Ryoku.FrameBars: the shared frame-bar schema + menu/bar catalogs every
+   # config root imports (shell/services/Config.qml, the launcher, widgets, and
+@@ -164,9 +165,9 @@ EOF
+   # one root. Omitting it loads no shell at all: qs fails the import and paints a
+   # bare Hyprland desktop. Pure QML + JS like Ryoku.Ui/PluginKit; strip the
+   # authoring-time install.sh and the JS unit test.
+-  install -d "$pkgdir/usr/lib/qt6/qml/Ryoku/FrameBars"
+-  cp -a "$_repo/ryoku/shell/framebars/." "$pkgdir/usr/lib/qt6/qml/Ryoku/FrameBars/"
+-  rm -f "$pkgdir/usr/lib/qt6/qml/Ryoku/FrameBars/install.sh" "$pkgdir"/usr/lib/qt6/qml/Ryoku/FrameBars/*.test.mjs
++  install -d "$pkgdir$qml_root/Ryoku/FrameBars"
++  cp -a "$_repo/ryoku/shell/framebars/." "$pkgdir$qml_root/Ryoku/FrameBars/"
++  rm -f "$pkgdir$qml_root/Ryoku/FrameBars/install.sh" "$pkgdir$qml_root"/Ryoku/FrameBars/*.test.mjs
+ 
+   # matugen templates (colors.json + kitty + Hyprland from a palette).
+   install -d "$cfg/matugen"
+@@ -250,6 +251,10 @@ EOF
+   done
+   install -Dm644 "$_repo/ryoku/apps/vesktop/themes/LICENSE" \
+     "$pkgdir/usr/share/licenses/ryoku-desktop/LICENSE.ryoku-discord"
++  # Ryoku's own license and the third-party notices travel with the payload on
++  # every edition, not only in the source checkout.
++  install -Dm644 "$_repo/LICENSE" "$pkgdir/usr/share/licenses/ryoku-desktop/LICENSE"
++  install -Dm644 "$_repo/NOTICE" "$pkgdir/usr/share/licenses/ryoku-desktop/NOTICE"
+ 
+   # neovim (LazyVim seed): the config only, not the repo docs.
+   install -Dm644 "$_repo/ryoku/apps/nvim/init.lua"       "$cfg/nvim/init.lua"
+@@ -311,28 +316,30 @@ EOF
+   install -Dm755 \
+     "$_repo/ryoku/lockscreen/qylock/quickshell-lockscreen/ryoku-qylock-unlock-prepare" \
+     "$pkgdir/usr/bin/ryoku-qylock-unlock-prepare"
+-  # the Wayland greeter compositor wrapper: weston --shell=kiosk at each
+-  # output's top mode, so the login screen matches a high-refresh session.
+-  install -Dm755 "$_repo/ryoku/lockscreen/sddm/ryoku-greeter" \
+-    "$pkgdir/usr/share/ryoku/lockscreen/ryoku-greeter"
+-  # the Wayland session wrapper: waits for the greeter (weston) to release the
+-  # GPU before the compositor probes KMS, so a hybrid-GPU laptop does not miss
+-  # its iGPU and fall back to a black headless dGPU (issue #174). Wired as SDDM's
+-  # [Wayland] SessionCommand by sddm/setup and doctor.
+-  install -Dm755 "$_repo/ryoku/lockscreen/sddm/ryoku-wayland-session" \
+-    "$pkgdir/usr/share/ryoku/lockscreen/ryoku-wayland-session"
+-  # the login screen guard: SDDM 0.21 reads a Wayland greeter that died as a
+-  # finished login and starts nothing afterwards; this restarts the display
+-  # manager when it runs with no greeter and no session. The runit service
+-  # rides the void/init loop above.
+-  install -Dm755 "$_repo/ryoku/lockscreen/sddm/ryoku-greeter-guard" \
+-    "$pkgdir/usr/share/ryoku/lockscreen/ryoku-greeter-guard"
+-  if [[ $RYOKU_INIT_MODE == systemd ]]; then
+-    install -Dm644 "$_repo/ryoku/lockscreen/sddm/ryoku-greeter-guard.service" \
+-      "$pkgdir/usr/lib/systemd/system/ryoku-greeter-guard.service"
++  if [[ $RYOKU_INIT_MODE != gentoo ]]; then
++    # the Wayland greeter compositor wrapper: weston --shell=kiosk at each
++    # output's top mode, so the login screen matches a high-refresh session.
++    install -Dm755 "$_repo/ryoku/lockscreen/sddm/ryoku-greeter" \
++      "$pkgdir/usr/share/ryoku/lockscreen/ryoku-greeter"
++    # the Wayland session wrapper: waits for the greeter (weston) to release the
++    # GPU before the compositor probes KMS, so a hybrid-GPU laptop does not miss
++    # its iGPU and fall back to a black headless dGPU (issue #174). Wired as SDDM's
++    # [Wayland] SessionCommand by sddm/setup and doctor.
++    install -Dm755 "$_repo/ryoku/lockscreen/sddm/ryoku-wayland-session" \
++      "$pkgdir/usr/share/ryoku/lockscreen/ryoku-wayland-session"
++    # the login screen guard: SDDM 0.21 reads a Wayland greeter that died as a
++    # finished login and starts nothing afterwards; this restarts the display
++    # manager when it runs with no greeter and no session. The runit service
++    # rides the void/init loop above.
++    install -Dm755 "$_repo/ryoku/lockscreen/sddm/ryoku-greeter-guard" \
++      "$pkgdir/usr/share/ryoku/lockscreen/ryoku-greeter-guard"
++    if [[ $RYOKU_INIT_MODE == systemd ]]; then
++      install -Dm644 "$_repo/ryoku/lockscreen/sddm/ryoku-greeter-guard.service" \
++        "$pkgdir/usr/lib/systemd/system/ryoku-greeter-guard.service"
++    fi
+   fi
+ 
+-  if [[ $RYOKU_INIT_MODE == systemd ]]; then
++  if [[ $RYOKU_INIT_MODE == systemd || $RYOKU_INIT_MODE == gentoo ]]; then
+     # Keep session-critical units in the system user-unit search path so global
+     # enablement reaches accounts that do not exist when the package is installed.
+     local unit
+@@ -348,7 +355,7 @@ EOF
+   fi
+ 
+   # The AI-usage collectors behind the qsbar AI pill ship with ryoku-rashin.
+-  if [[ $RYOKU_INIT_MODE == systemd ]]; then
++  if [[ $RYOKU_INIT_MODE == systemd || $RYOKU_INIT_MODE == gentoo ]]; then
+     # The globally enabled bootstrap lays a missing config before the first
+     # compositor reads it; the remaining session units are installed above.
+ 
+@@ -383,6 +390,14 @@ EOF
+   install -d "$pkgdir/usr/share/ryoku/rices"
+   cp -a "$_repo/ryoku/assets/rices/." "$pkgdir/usr/share/ryoku/rices/"
+ 
++  # Wallpapers, decor art and brand assets are user data on Arch: the installer
++  # seeds them into ~/Pictures and ~/.local/share. Ship the same source sets so
++  # the Gentoo installer can do the same without a checkout.
++  install -d "$pkgdir/usr/share/ryoku/wallpapers"
++  cp -a "$_repo/ryoku/assets/wallpapers/." "$pkgdir/usr/share/ryoku/wallpapers/"
++  install -d "$pkgdir/usr/share/ryoku/assets/brand"
++  cp -a "$_repo/ryoku/assets/brand/." "$pkgdir/usr/share/ryoku/assets/brand/"
++
+   # cp -a kept source mode bits; normalize so hypr/scripts stays executable
+   # and the rest is world-readable data.
+   chmod -R u=rwX,go=rX "$pkgdir/usr/share/ryoku"
+@@ -461,7 +476,7 @@ EOF
+   install -Dm644 "$_repo/system/hardware/ddc/60-ryoku-i2c.rules" \
+     "$pkgdir/usr/lib/udev/rules.d/60-ryoku-i2c.rules"
+ 
+-  if [[ $RYOKU_INIT_MODE == systemd ]]; then
++  if [[ $RYOKU_INIT_MODE == systemd || $RYOKU_INIT_MODE == gentoo ]]; then
+     # The rule's group; Void declares it as a template system_group instead.
+     install -Dm644 "$_repo/system/hardware/ddc/ryoku-i2c.sysusers" \
+       "$pkgdir/usr/lib/sysusers.d/ryoku-i2c.conf"
+@@ -517,7 +532,7 @@ EOF
+   install -Dm644 "$_repo/system/hardware/bluetooth/99-ryoku-bt-autosuspend.conf" \
+     "$pkgdir/usr/lib/modprobe.d/99-ryoku-bt-autosuspend.conf"
+ 
+-  if [[ $RYOKU_INIT_MODE == systemd ]]; then
++  if [[ $RYOKU_INIT_MODE == systemd || $RYOKU_INIT_MODE == gentoo ]]; then
+     # The systemd reset service needs a matching manage-units policy grant.
+     install -Dm644 "$_repo/system/hardware/bluetooth/ryoku-bluetooth-reset.service" \
+       "$pkgdir/usr/lib/systemd/user/ryoku-bluetooth-reset.service"
+@@ -544,7 +559,7 @@ EOF
+   # when the user left the switch armed.
+   install -Dm644 "$_repo/system/hardware/network/55-ryoku-network-kill.rules" \
+     "$pkgdir/usr/share/polkit-1/rules.d/55-ryoku-network-kill.rules"
+-  if [[ $RYOKU_INIT_MODE == systemd ]]; then
++  if [[ $RYOKU_INIT_MODE == systemd || $RYOKU_INIT_MODE == gentoo ]]; then
+     install -Dm644 "$_repo/system/hardware/network/ryoku-network-kill-guard.service" \
+       "$pkgdir/usr/lib/systemd/system/ryoku-network-kill-guard.service"
+     install -Dm644 "$_repo/system/hardware/network/ryoku-network-kill-disconnect.service" \
+@@ -588,15 +603,17 @@ EOF
+ 
+   # The sessionless lid policy belongs to logind. XBPS actions run the guarded
+   # cutover that the ALPM hooks provide on Arch.
+-  if [[ $RYOKU_INIT_MODE == systemd ]]; then
++  if [[ $RYOKU_INIT_MODE == systemd || $RYOKU_INIT_MODE == gentoo ]]; then
+     install -Dm644 "$_repo/system/hardware/power/logind-ryoku-lid.conf" \
+       "$pkgdir/etc/systemd/logind.conf.d/10-ryoku-lid.conf"
+-    install -Dm644 "$_repo/system/hardware/power/94-ryoku-power-cutover-prepare.hook" \
+-      "$pkgdir/usr/share/libalpm/hooks/94-ryoku-power-cutover-prepare.hook"
+-    install -Dm644 "$_repo/system/hardware/power/95-ryoku-power-cutover.hook" \
+-      "$pkgdir/usr/share/libalpm/hooks/95-ryoku-power-cutover.hook"
+-    install -Dm644 "$_repo/system/policy/96-ryoku-polkit-reload.hook" \
+-      "$pkgdir/usr/share/libalpm/hooks/96-ryoku-polkit-reload.hook"
++    if [[ $RYOKU_INIT_MODE == systemd ]]; then
++      install -Dm644 "$_repo/system/hardware/power/94-ryoku-power-cutover-prepare.hook" \
++        "$pkgdir/usr/share/libalpm/hooks/94-ryoku-power-cutover-prepare.hook"
++      install -Dm644 "$_repo/system/hardware/power/95-ryoku-power-cutover.hook" \
++        "$pkgdir/usr/share/libalpm/hooks/95-ryoku-power-cutover.hook"
++      install -Dm644 "$_repo/system/policy/96-ryoku-polkit-reload.hook" \
++        "$pkgdir/usr/share/libalpm/hooks/96-ryoku-polkit-reload.hook"
++    fi
+   else
+     install -Dm644 "$_repo/system/hardware/power/logind-ryoku-lid.conf" \
+       "$pkgdir/etc/elogind/logind.conf.d/10-ryoku-lid.conf"
+@@ -627,10 +644,14 @@ EOF
+     "$pkgdir/usr/share/polkit-1/rules.d/53-ryoku-game-tune.rules"
+ 
+   # limine-snapper-sync runs this after a successful whole-system restore.
+-  install -Dm755 "$_repo/system/boot/limine/90-ryoku-restore-default" \
+-    "$pkgdir/etc/boot/hooks/post.d/90-ryoku-restore-default"
++  if [[ $RYOKU_INIT_MODE != gentoo ]]; then
++    install -Dm755 "$_repo/system/boot/limine/90-ryoku-restore-default" \
++      "$pkgdir/etc/boot/hooks/post.d/90-ryoku-restore-default"
++  fi
+ 
+-  if [[ $RYOKU_INIT_MODE == systemd ]]; then
++  if [[ $RYOKU_INIT_MODE == gentoo ]]; then
++    :
++  elif [[ $RYOKU_INIT_MODE == systemd ]]; then
+     # Arch owns this Limine, mkinitcpio and Plymouth integration. Void uses
+     # dracut and has no package hook directory matching these files.
+     install -Dm755 "$_repo/system/boot/limine/ryoku-windows-entry" \
+@@ -665,15 +686,15 @@ case "${1:-}" in
+     ;;
+   install)
+     pkgdir=${2:?install requires a destination root}
+-    RYOKU_INIT_MODE=${3:?install requires systemd or runit}
++    RYOKU_INIT_MODE=${3:?install requires systemd, runit, or gentoo}
+     case "$RYOKU_INIT_MODE" in
+-      systemd|runit) ;;
++      systemd|runit|gentoo) ;;
+       *) printf 'unsupported init mode: %s\n' "$RYOKU_INIT_MODE" >&2; exit 2 ;;
+     esac
+     package
+     ;;
+   *)
+-    printf 'usage: %s <build|install DESTDIR systemd|runit>\n' "$0" >&2
++    printf 'usage: %s <build|install DESTDIR systemd|runit|gentoo>\n' "$0" >&2
+     exit 2
+     ;;
+ esac
+diff --git a/release/packages/ryoku-hub/payload.sh b/release/packages/ryoku-hub/payload.sh
+index eb701a62e..da6ec6772 100755
+--- a/release/packages/ryoku-hub/payload.sh
++++ b/release/packages/ryoku-hub/payload.sh
+@@ -18,16 +18,16 @@ build)
+ 	CGO_ENABLED=0 go build -trimpath -mod=vendor -o "$RYOKU_BUILD_DIR/ryoku-hub" .
+ 	;;
+ install)
+-	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit}
+-	init=${3:?usage: payload.sh install DESTDIR systemd|runit}
++	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
++	init=${3:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
+ 	case "$init" in
+-	systemd|runit) ;;
++	systemd|runit|gentoo) ;;
+ 	*) printf 'payload.sh: unsupported init system: %s\n' "$init" >&2; exit 2 ;;
+ 	esac
+ 	install -Dm755 "$RYOKU_BUILD_DIR/ryoku-hub" "$destdir/usr/bin/ryoku-hub"
+ 	;;
+ *)
+-	printf 'usage: payload.sh build | install DESTDIR systemd|runit\n' >&2
++	printf 'usage: payload.sh build | install DESTDIR systemd|runit|gentoo\n' >&2
+ 	exit 2
+ 	;;
+ esac
+diff --git a/release/packages/ryoku-palette-bridge/payload.sh b/release/packages/ryoku-palette-bridge/payload.sh
+index a8755c01f..b70c7ac23 100755
+--- a/release/packages/ryoku-palette-bridge/payload.sh
++++ b/release/packages/ryoku-palette-bridge/payload.sh
+@@ -19,10 +19,10 @@ build)
+ 		-o "$RYOKU_BUILD_DIR/ryoku-palette-bridge" .
+ 	;;
+ install)
+-	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit}
+-	init=${3:?usage: payload.sh install DESTDIR systemd|runit}
++	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
++	init=${3:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
+ 	case "$init" in
+-	systemd|runit) ;;
++	systemd|runit|gentoo) ;;
+ 	*) printf 'payload.sh: unsupported init system: %s\n' "$init" >&2; exit 2 ;;
+ 	esac
+ 	install -Dm755 "$RYOKU_BUILD_DIR/ryoku-palette-bridge" \
+@@ -31,7 +31,7 @@ install)
+ 		"$destdir/usr/bin/ryoku-palette-bridge-doctor"
+ 	install -Dm755 "$RYOKU_SRC/ryoku/palette-bridge/remove-integrations.sh" \
+ 		"$destdir/usr/bin/ryoku-palette-bridge-remove-integrations"
+-	if [ "$init" = systemd ]; then
++	if [ "$init" = systemd ] || [ "$init" = gentoo ]; then
+ 		install -Dm644 "$RYOKU_SRC/ryoku/palette-bridge/packaging/systemd/ryoku-palette-bridge.service" \
+ 			"$destdir/usr/lib/systemd/user/ryoku-palette-bridge.service"
+ 	fi
+@@ -44,7 +44,7 @@ install)
+ 		"$destdir/usr/share/licenses/ryoku-palette-bridge/LICENSE"
+ 	;;
+ *)
+-	printf 'usage: payload.sh build | install DESTDIR systemd|runit\n' >&2
++	printf 'usage: payload.sh build | install DESTDIR systemd|runit|gentoo\n' >&2
+ 	exit 2
+ 	;;
+ esac
+diff --git a/release/packages/ryoku-rashin/payload.sh b/release/packages/ryoku-rashin/payload.sh
+index 4f5d7baba..98e12b3d0 100755
+--- a/release/packages/ryoku-rashin/payload.sh
++++ b/release/packages/ryoku-rashin/payload.sh
+@@ -23,10 +23,10 @@ build)
+ 	cp "$RYOKU_BUILD_DIR/rashin-app-build/rashin-app" "$RYOKU_BUILD_DIR/rashin-app"
+ 	;;
+ install)
+-	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit}
+-	init=${3:?usage: payload.sh install DESTDIR systemd|runit}
++	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
++	init=${3:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
+ 	case "$init" in
+-	systemd|runit) ;;
++	systemd|runit|gentoo) ;;
+ 	*) printf 'payload.sh: unsupported init system: %s\n' "$init" >&2; exit 2 ;;
+ 	esac
+ 	install -Dm755 "$RYOKU_BUILD_DIR/ryoku-rashin" "$destdir/usr/bin/ryoku-rashin"
+@@ -49,7 +49,7 @@ install)
+ 	for collector in ryoku-ai-usage claude-usage codex-usage opencode-usage grok-usage; do
+ 		install -Dm755 "$RYOKU_SRC/ryoku/rashin/usage/$collector" "$destdir/usr/bin/$collector"
+ 	done
+-	if [ "$init" = systemd ]; then
++	if [ "$init" = systemd ] || [ "$init" = gentoo ]; then
+ 		install -Dm644 "$RYOKU_SRC/ryoku/rashin/systemd/ryoku-rashin.service" \
+ 			"$destdir/usr/lib/systemd/user/ryoku-rashin.service"
+ 		install -Dm644 "$RYOKU_SRC/ryoku/rashin/systemd/ryoku-prowl.service" \
+@@ -63,7 +63,7 @@ install)
+ 	fi
+ 	;;
+ *)
+-	printf 'usage: payload.sh build | install DESTDIR systemd|runit\n' >&2
++	printf 'usage: payload.sh build | install DESTDIR systemd|runit|gentoo\n' >&2
+ 	exit 2
+ 	;;
+ esac
+diff --git a/release/packages/ryoku-shell/payload.sh b/release/packages/ryoku-shell/payload.sh
+index 88dfd470b..e510706c0 100755
+--- a/release/packages/ryoku-shell/payload.sh
++++ b/release/packages/ryoku-shell/payload.sh
+@@ -19,10 +19,10 @@ build)
+ 	"$RYOKU_SRC/ryoku/shell/livewall/build.sh" "$RYOKU_BUILD_DIR/ryoku-livewall"
+ 	;;
+ install)
+-	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit}
+-	init=${3:?usage: payload.sh install DESTDIR systemd|runit}
++	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
++	init=${3:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
+ 	case "$init" in
+-	systemd|runit) ;;
++	systemd|runit|gentoo) ;;
+ 	*) printf 'payload.sh: unsupported init system: %s\n' "$init" >&2; exit 2 ;;
+ 	esac
+ 	install -Dm755 "$RYOKU_BUILD_DIR/ryoku-shell" "$destdir/usr/bin/ryoku-shell"
+@@ -42,7 +42,7 @@ install)
+ 	cp -a "$RYOKU_SRC/ryoku/shell/quickshell/reload-cover/." "$destdir/usr/share/ryoku/reload-cover/"
+ 	;;
+ *)
+-	printf 'usage: payload.sh build | install DESTDIR systemd|runit\n' >&2
++	printf 'usage: payload.sh build | install DESTDIR systemd|runit|gentoo\n' >&2
+ 	exit 2
+ 	;;
+ esac
+diff --git a/release/packages/ryoku/payload.sh b/release/packages/ryoku/payload.sh
+index ecb8ee188..bda3c2f7c 100755
+--- a/release/packages/ryoku/payload.sh
++++ b/release/packages/ryoku/payload.sh
+@@ -19,15 +19,24 @@ build)
+ 	CGO_ENABLED=0 go build -trimpath -mod=vendor -o "$RYOKU_BUILD_DIR/ryoku-host" ./cmd/ryoku-host
+ 	;;
+ install)
+-	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit}
+-	init=${3:?usage: payload.sh install DESTDIR systemd|runit}
++	destdir=${2:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
++	init=${3:?usage: payload.sh install DESTDIR systemd|runit|gentoo}
+ 	case "$init" in
+-	systemd|runit) ;;
++	systemd|runit|gentoo) ;;
+ 	*) printf 'payload.sh: unsupported init system: %s\n' "$init" >&2; exit 2 ;;
+ 	esac
+ 	install -Dm755 "$RYOKU_BUILD_DIR/ryoku" "$destdir/usr/bin/ryoku"
+ 	install -Dm755 "$RYOKU_BUILD_DIR/ryoku-host" "$destdir/usr/bin/ryoku-host"
+-	if [ "$init" = systemd ]; then
++	if [ "$init" = gentoo ]; then
++		install -Dm644 "$RYOKU_SRC/ryoku/cli/systemd/ryoku-boot-guard.service" \
++			"$destdir/usr/lib/systemd/system/ryoku-boot-guard.service"
++		install -Dm644 "$RYOKU_SRC/ryoku/cli/systemd/ryoku.tmpfiles.conf" \
++			"$destdir/usr/lib/tmpfiles.d/ryoku.conf"
++		install -Dm644 "$RYOKU_SRC/gentoo/packages/translations.tsv" \
++			"$destdir/usr/share/ryoku/packages/gentoo.tsv"
++		install -Dm644 "$RYOKU_SRC/gentoo/packages/bundles/gentoo.tsv" \
++			"$destdir/usr/share/ryoku/packages/bundles/gentoo.tsv"
++	elif [ "$init" = systemd ]; then
+ 		install -Dm644 "$RYOKU_SRC/ryoku/cli/systemd/ryoku-boot-guard.service" \
+ 			"$destdir/usr/lib/systemd/system/ryoku-boot-guard.service"
+ 		install -Dm644 "$RYOKU_SRC/ryoku/cli/systemd/ryoku.tmpfiles.conf" \
+@@ -39,7 +48,7 @@ install)
+ 	fi
+ 	;;
+ *)
+-	printf 'usage: payload.sh build | install DESTDIR systemd|runit\n' >&2
++	printf 'usage: payload.sh build | install DESTDIR systemd|runit|gentoo\n' >&2
+ 	exit 2
+ 	;;
+ esac
