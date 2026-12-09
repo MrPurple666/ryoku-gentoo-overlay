@@ -28,7 +28,8 @@ src_compile() {
 	rm -rf "${work}"
 	mkdir -p "${work}/scripts"
 	cp "${S}/release/packages/ryoku-cursor-material/themes.json" \
-		"${S}/release/packages/ryoku-cursor-material/compile_bibata_material.fish" \
+		"${work}/themes.json"
+	cp "${S}/release/packages/ryoku-cursor-material/compile_bibata_material.fish" \
 		"${S}/release/packages/ryoku-cursor-material/metadata_generator.py" \
 		"${work}/scripts/"
 	local bibata
