@@ -1,9 +1,11 @@
 EAPI=8
 
+inherit ryoku-gentoo
+
 DESCRIPTION="Material Bibata pointer in the Ryoku accent"
 HOMEPAGE="https://github.com/SakibShahariar/material-bibata-cursor"
 _BIBATA_COMMIT=f4ccfe8abb63fddc7b3ce51a866fd8378395cb3d
-SRC_URI="https://github.com/rtgiskard/bibata_cursor/archive/${_BIBATA_COMMIT}.tar.gz -> bibata_cursor-${_BIBATA_COMMIT}.tar.gz"
+SRC_URI+=" https://github.com/rtgiskard/bibata_cursor/archive/${_BIBATA_COMMIT}.tar.gz -> bibata_cursor-${_BIBATA_COMMIT}.tar.gz"
 
 LICENSE="GPL-3+ MIT"
 SLOT="0"
