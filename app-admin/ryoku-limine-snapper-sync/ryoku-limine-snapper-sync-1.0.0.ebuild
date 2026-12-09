@@ -14,6 +14,8 @@ RDEPEND="
 	sys-fs/btrfs-progs
 "
 
+S="${WORKDIR}"
+
 src_install() {
 	dobin "${FILESDIR}/ryoku-limine-snapper-sync"
 	systemd_dounit "${FILESDIR}/ryoku-limine-snapper-sync.service"

@@ -4,6 +4,7 @@ DESCRIPTION="Native music client and background playback daemon for Ryoku"
 HOMEPAGE="https://github.com/ryoku-dev/ryotunes"
 SRC_URI="https://github.com/ryoku-dev/ryotunes/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz"
 S="${WORKDIR}/ryotunes-${PV}"
+RESTRICT="network-sandbox"
 
 LICENSE="GPL-3+"
 SLOT="0"

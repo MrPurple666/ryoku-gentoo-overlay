@@ -7,3 +7,4 @@ SLOT="0"
 KEYWORDS="~amd64"
 
 RDEPEND="|| ( gui-apps/ryoku-desktop-niri )"
+S="${WORKDIR}"

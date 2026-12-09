@@ -5,6 +5,7 @@ HOMEPAGE="https://github.com/Ryoku-dev/ryomanager"
 _COMMIT=459c6714e31276f73025369e722cf4ab48eccbc3
 SRC_URI="https://github.com/Ryoku-dev/ryomanager/archive/${_COMMIT}.tar.gz -> ${P}.tar.gz"
 S="${WORKDIR}/ryomanager-${_COMMIT}"
+RESTRICT="network-sandbox"
 
 LICENSE="GPL-3"
 SLOT="0"
