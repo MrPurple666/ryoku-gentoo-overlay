@@ -29,7 +29,8 @@ BDEPEND="
 
 src_compile() {
 	cd "${S}/ui" || die
-	npm install --global pnpm || die "pnpm install"
+	npm install --global --prefix "${WORKDIR}/npm-prefix" pnpm || die "pnpm install"
+	export PATH="${WORKDIR}/npm-prefix/bin:${PATH}"
 	pnpm install --frozen-lockfile || die "ui dependencies"
 	pnpm run build || die "ui build"
 	cd "${S}" || die
