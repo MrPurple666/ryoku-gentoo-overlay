@@ -1,0 +1,13 @@
+[Unit]
+Description=Install the official Ryoku store content for a new account
+ConditionPathExists=%h/.local/state/ryoku/gentoo-store-defaults
+After=default.target
+Before=ryoku-session.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/ryoku-gentoo-store-defaults
+RemainAfterExit=yes
+
+[Install]
+WantedBy=default.target

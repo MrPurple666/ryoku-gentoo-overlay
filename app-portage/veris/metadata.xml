@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>antonio@localhost</email>
+		<name>Antonio</name>
+	</maintainer>
+	<longdescription>
+		Veris previews Portage operations, hashes a typed plan, and applies it
+		only after terminal confirmation or an exact approval digest.
+	</longdescription>
+	<use/>
+</pkgmetadata>

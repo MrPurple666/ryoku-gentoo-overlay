@@ -1,0 +1,62 @@
+#!/bin/sh
+# Seed the official RyoStore content on a new Gentoo account. The content is
+# shipped by ryoku-desktop; installing it creates per-user receipts without
+# activating anything. The installer leaves the marker only for fresh accounts,
+# so an existing user's chosen look is never overwritten.
+set -eu
+
+state_home=${XDG_STATE_HOME:-"$HOME/.local/state"}
+marker="$state_home/ryoku/gentoo-store-defaults"
+[ -f "$marker" ] || exit 0
+
+# The content engine reads the shell's component contract from the user's
+# materialized config. Lay the packaged base first on a virgin account.
+ryoku=${RYOKU_GENTOO_RYOKU:-/usr/bin/ryoku}
+if [ ! -f "$HOME/.config/quickshell/shell/components.json" ]; then
+	if [ ! -x "$ryoku" ]; then
+		printf 'ryoku-gentoo-store-defaults: ryoku is missing; cannot materialize the base config\n' >&2
+		exit 1
+	fi
+	"$ryoku" materialize
+fi
+
+root=${RYOKU_GENTOO_STORE_ROOT:-/usr/share/ryostore}
+content=${RYOKU_GENTOO_STORE_CONTENT:-/usr/bin/ryostore-content}
+registry="$root/subshells/registry.json"
+if [ ! -x "$content" ] || [ ! -r "$registry" ]; then
+	printf 'ryoku-gentoo-store-defaults: store payload is missing\n' >&2
+	exit 1
+fi
+
+tmp=$(mktemp "${TMPDIR:-/tmp}/ryoku-store-defaults.XXXXXX")
+trap 'rm -f "$tmp"' EXIT HUP INT TERM
+
+jq -r '.subshells[] | select(.official == true) | [.id, .version, .manifestSha256] | @tsv' \
+	"$registry" >"$tmp"
+
+while IFS="$(printf '\t')" read -r id version hash; do
+	[ -n "$id" ] || continue
+	receipt="$state_home/ryoku/store/subshells/$id.json"
+	if [ -f "$receipt" ]; then
+		continue
+	fi
+	if ! "$content" install "$root" "$id" "$version" "$hash"; then
+		printf 'ryoku-gentoo-store-defaults: could not install %s; will retry at next login\n' "$id" >&2
+		exit 1
+	fi
+done <"$tmp"
+
+# New Gentoo accounts start on the Python shell. Existing accounts have no
+# marker, and an account that already chose a look keeps it.
+store_cli=${RYOKU_GENTOO_STORE_CLI:-/usr/bin/ryostore}
+if [ -x "$store_cli" ]; then
+	if ! "$store_cli" internal shells-apply python; then
+		printf 'ryoku-gentoo-store-defaults: could not activate the python shell\n' >&2
+		exit 1
+	fi
+else
+	printf 'ryoku-gentoo-store-defaults: ryostore is missing; cannot activate the python shell\n' >&2
+	exit 1
+fi
+
+rm -f "$marker"
