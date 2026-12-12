@@ -8,7 +8,7 @@ EAPI=8
 inherit toolchain-funcs
 
 # Gentoo has no epoch. Upstream reset the version from 1.10.2 to 1.1.1, so
-# the package version stays 1.10.2_p2 (newer for Portage) while the installed
+# the package version stays 1.10.2_p3 (newer for Portage) while the installed
 # payload reports the upstream release it carries.
 #
 # The source is the public upstream archive. The Gentoo payload mode and the

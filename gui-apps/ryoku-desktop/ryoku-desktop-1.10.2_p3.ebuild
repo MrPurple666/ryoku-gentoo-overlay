@@ -171,6 +171,33 @@ src_install() {
 	RYOKU_BUILD_DIR="${WORKDIR}/desktop-build" \
 		ryoku_payload_install ryoku-desktop gentoo
 	install -Dm755 "${WORKDIR}/prebuilt/ryostore" "${D}/usr/bin/ryostore"
+
+	# The shared payload normally installs these, but the Gentoo libdir is
+	# lib64 and the Hyperion payload also needs Lithic and FrameBars. Install
+	# the compiled modules explicitly so the rootfs validator and Qt imports
+	# never depend on the payload build directory being left behind.
+	local qml_root qml_build source_dir
+	qml_root="$(ryoku_qml_dir)" || die "cannot resolve the Qt QML directory"
+	qml_build="${WORKDIR}/desktop-build/qml"
+	for module in Ryoku/Ui Lithic; do
+		[[ -d "${qml_build}/${module}" ]] ||
+			die "missing compiled QML module ${module}"
+		install -d "${D}${qml_root}/${module}"
+		cp -a "${qml_build}/${module}/." "${D}${qml_root}/${module}/"
+		chmod -R u=rwX,go=rX "${D}${qml_root}/${module}"
+	done
+	for module in Ryoku/PluginKit Ryoku/FrameBars; do
+		case "${module}" in
+		Ryoku/PluginKit) source_dir="${S}/ryoku/shell/quickshell/plugins/kit" ;;
+		Ryoku/FrameBars) source_dir="${S}/ryoku/shell/framebars" ;;
+		esac
+		install -d "${D}${qml_root}/${module}"
+		cp -a "${source_dir}/." "${D}${qml_root}/${module}/"
+		rm -f "${D}${qml_root}/${module}/install.sh"
+		find "${D}${qml_root}/${module}" -maxdepth 1 -name '*.test.mjs' -delete
+		chmod -R u=rwX,go=rX "${D}${qml_root}/${module}"
+	done
+
 	exeinto /usr/bin
 	newexe "${FILESDIR}/ryoku-gentoo-store-defaults" ryoku-gentoo-store-defaults
 	insinto /usr/lib/systemd/user
