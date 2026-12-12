@@ -1063,3 +1063,21 @@ index ecb8ee188..bda3c2f7c 100755
  	exit 2
  	;;
  esac
+diff --git a/release/packages/ryoku-desktop/ryostore-source.sh b/release/packages/ryoku-desktop/ryostore-source.sh
+index c3e6eb938..f192efc64 100755
+--- a/release/packages/ryoku-desktop/ryostore-source.sh
++++ b/release/packages/ryoku-desktop/ryostore-source.sh
+@@ -29,7 +29,12 @@ prepare() (
+     [[ $(git -C "$work/source" rev-parse HEAD) == "$revision" ]] || { printf 'Fetched Ryostore is not %s\n' "$revision" >&2; return 1; }
+     rm -rf "$work/source/.git"
+   fi
+-  (cd "$work/source" && GOFLAGS='' GOTOOLCHAIN=local go mod vendor)
++  if [[ -n ${RYOSTORE_VENDOR_ARCHIVE:-} ]]; then
++    tar -xzf "$RYOSTORE_VENDOR_ARCHIVE" -C "$work/source"
++  fi
++  if [[ ! -d $work/source/vendor ]]; then
++    (cd "$work/source" && GOFLAGS='' GOTOOLCHAIN=local go mod vendor)
++  fi
+   printf '%s\n' "$revision" > "$work/source/.revision"
+   mv "$work/source" "$destination"
+   rm -rf "$work"
