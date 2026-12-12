@@ -1097,3 +1097,18 @@ index d6428aa9a..badd2b30d 100644
  
      contentItem: Item {
          implicitWidth: trigger.implicitWidth
+
+diff --git a/ryoku/hub/quickshell/components/about/CardEditor.qml b/ryoku/hub/quickshell/components/about/CardEditor.qml
+--- a/ryoku/hub/quickshell/components/about/CardEditor.qml
++++ b/ryoku/hub/quickshell/components/about/CardEditor.qml
+@@ -117,6 +117,10 @@
+     actions: [{ text: I18n.tr("Done"), kind: "gold" }]
+     onClosed: { root.previewTier = -1; Badge.clearPreview(); }
+ 
++    // Studio opens the editor directly, so the card store Binder would register
++    // lazily must exist before the first hero read or write.
++    Component.onCompleted: Changes.ensureStore("card", Qt.resolvedUrl("CardStore.qml"))
++
+     // the picked file goes to ryoku-hub, which reads what it is from its bytes and keeps it
+     // beside profile.json; a new picture starts as a photo, framed to fill, and the cutout of
+     // the last one no longer fits it
