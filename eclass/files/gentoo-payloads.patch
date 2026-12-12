@@ -1081,3 +1081,19 @@ index c3e6eb938..f192efc64 100755
    printf '%s\n' "$revision" > "$work/source/.revision"
    mv "$work/source" "$destination"
    rm -rf "$work"
+diff --git a/docs/lithic/library/qml/Lithic/Disclosure.qml b/docs/lithic/library/qml/Lithic/Disclosure.qml
+index d6428aa9a..badd2b30d 100644
+--- a/docs/lithic/library/qml/Lithic/Disclosure.qml
++++ b/docs/lithic/library/qml/Lithic/Disclosure.qml
+@@ -20,7 +20,10 @@ T.Control {
+ 
+     Accessible.role: Accessible.Grouping
+     Accessible.name: accessibleName
+-    Accessible.expanded: open
++    // Accessible.expanded works on Qt 6.12 but not on the Qt 6.11 series this
++    // edition ships; an unknown attached property drops the whole Settings
++    // page. Describe the state until the module's minimum Qt is 6.12.
++    Accessible.description: open ? qsTr("Expanded") : qsTr("Collapsed")
+ 
+     contentItem: Item {
+         implicitWidth: trigger.implicitWidth
