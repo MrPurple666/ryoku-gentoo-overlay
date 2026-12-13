@@ -1112,3 +1112,25 @@ diff --git a/ryoku/hub/quickshell/components/about/CardEditor.qml b/ryoku/hub/qu
      // the picked file goes to ryoku-hub, which reads what it is from its bytes and keeps it
      // beside profile.json; a new picture starts as a photo, framed to fill, and the cutout of
      // the last one no longer fits it
+
+diff --git a/ryoku/apps/ryostore/backend/routing.go b/ryoku/apps/ryostore/backend/routing.go
+--- a/ryoku/apps/ryostore/backend/routing.go
++++ b/ryoku/apps/ryostore/backend/routing.go
+@@ -61,10 +61,16 @@
+ }
+ 
+ func runOpen(args []string) error {
++	if len(args) == 0 {
++		args = []string{"discover"}
++	}
+ 	if len(args) != 1 || !storeSection(args[0]) {
+ 		return fmt.Errorf("open needs a valid section")
+ 	}
+-	cmd := exec.Command("ryostore-app", "--open", args[0])
++	// The pinned market app has no section flag; keep the route validated for
++	// every caller, but launch the app at its landing view instead of passing an
++	// unsupported flag that makes it exit before drawing.
++	cmd := exec.Command("ryostore-app")
+ 	cmd.Stderr = os.Stderr
+ 	if err := cmd.Start(); err != nil {
+ 		return fmt.Errorf("start ryostore-app: %w", err)
